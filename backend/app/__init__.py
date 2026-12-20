@@ -1,0 +1,1 @@
+"""EcoLedger backend application package."""
